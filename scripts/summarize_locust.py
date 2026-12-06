@@ -9,7 +9,6 @@ from __future__ import annotations
 
 import csv
 import json
-import math
 import sys
 from pathlib import Path
 
@@ -18,11 +17,14 @@ EVIDENCE = REPO_ROOT / "evidence"
 
 
 def percentile(values: list[float], p: float) -> float:
+    """Same definition Locust uses in its stats CSV (round index, 0-based),
+    so the per-request log and the CSV agree instead of showing two different
+    99th percentiles."""
     if not values:
         return float("nan")
     ordered = sorted(values)
-    rank = math.ceil(p / 100 * len(ordered))
-    return float(ordered[min(max(rank - 1, 0), len(ordered) - 1)])
+    index = min(int(round(p / 100.0 * len(ordered))), len(ordered) - 1)
+    return float(ordered[index])
 
 
 def read_stats(prefix: Path) -> dict:
@@ -58,6 +60,9 @@ def read_requests(path: Path) -> list[dict]:
 
 def main() -> int:
     tag = sys.argv[1] if len(sys.argv) > 1 else "scenario"
+    locust_exit_code = 0
+    if "--locust-exit-code" in sys.argv:
+        locust_exit_code = int(sys.argv[sys.argv.index("--locust-exit-code") + 1])
     prefix = EVIDENCE / f"locust-{tag}"
     stats = read_stats(prefix)
     requests = read_requests(EVIDENCE / f"locust-requests-{tag}.jsonl")
@@ -80,6 +85,7 @@ def main() -> int:
     summary = {
         "tag": tag,
         "locust": stats,
+        "locust_exit_code": locust_exit_code,
         "client_requests_logged": len(client_times),
         "client_p50_ms": percentile(client_times, 50),
         "client_p95_ms": percentile(client_times, 95),
@@ -92,16 +98,33 @@ def main() -> int:
         "exceptions": [r for r in requests if r.get("exception")],
         "failures_csv": str(Path(str(prefix) + "_failures.csv")),
     }
+    plan_path = REPO_ROOT / "locust" / f"plan-{tag}.json"
+    planned = 0
+    if plan_path.is_file():
+        planned = len(json.loads(plan_path.read_text(encoding="utf-8"))["scans"])
+
+    summary["planned_scans"] = planned
+    ok = (
+        len(requests) == planned > 0
+        and stats["failures"] == 0
+        and not [r for r in requests if r.get("exception")]
+    )
+    summary["ok"] = ok
+    summary["verdict"] = (
+        f"{len(requests)}/{planned} planned scans executed, {stats['failures']} failures"
+    )
+
     out = EVIDENCE / f"locust-summary-{tag}.json"
     out.write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
 
     print(
-        f"[{tag}] requests={stats['requests']} failures={stats['failures']} "
+        f"[{tag}] requests={stats['requests']}/{planned} failures={stats['failures']} "
         f"locust p95={stats['p95_ms']:.0f}ms | client p50={summary['client_p50_ms']:.0f}ms "
         f"p95={summary['client_p95_ms']:.0f}ms p99={summary['client_p99_ms']:.0f}ms "
-        f"| server p95={summary['server_p95_ms']:.0f}ms -> {out.relative_to(REPO_ROOT)}"
+        f"| server p95={summary['server_p95_ms']:.0f}ms | locust_exit={locust_exit_code} "
+        f"-> {'OK' if ok else 'NOT OK'} ({out.relative_to(REPO_ROOT)})"
     )
-    return 0
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

@@ -1,0 +1,46 @@
+-- PostgreSQL 16.9 · schema of database checkin2975_test
+
+[checkin_record] checkin_record_pkey
+    CREATE UNIQUE INDEX checkin_record_pkey ON public.checkin_record USING btree (id)
+[checkin_record] ix_checkin_event_time
+    CREATE INDEX ix_checkin_event_time ON public.checkin_record USING btree (event_id, checked_in_at)
+[checkin_record] ix_checkin_record_org_id
+    CREATE INDEX ix_checkin_record_org_id ON public.checkin_record USING btree (org_id)
+[checkin_record] uq_checkin_event_ticket_live
+    CREATE UNIQUE INDEX uq_checkin_event_ticket_live ON public.checkin_record USING btree (event_id, ticket_id) WHERE (deleted_at IS NULL)
+[checkin_record] uq_checkin_scan_id_live
+    CREATE UNIQUE INDEX uq_checkin_scan_id_live ON public.checkin_record USING btree (scan_id) WHERE (deleted_at IS NULL)
+[interaction_record] interaction_record_pkey
+    CREATE UNIQUE INDEX interaction_record_pkey ON public.interaction_record USING btree (id)
+[interaction_record] ix_interaction_event_kind
+    CREATE INDEX ix_interaction_event_kind ON public.interaction_record USING btree (event_id, kind)
+[interaction_record] ix_interaction_record_org_id
+    CREATE INDEX ix_interaction_record_org_id ON public.interaction_record USING btree (org_id)
+[interaction_record] uq_interaction_checkin_kind_live
+    CREATE UNIQUE INDEX uq_interaction_checkin_kind_live ON public.interaction_record USING btree (checkin_id, kind) WHERE (deleted_at IS NULL)
+[member_event] ix_member_event_org_id
+    CREATE INDEX ix_member_event_org_id ON public.member_event USING btree (org_id)
+[member_event] member_event_pkey
+    CREATE UNIQUE INDEX member_event_pkey ON public.member_event USING btree (id)
+[organization] organization_pkey
+    CREATE UNIQUE INDEX organization_pkey ON public.organization USING btree (id)
+[scan_attempt] ix_scan_attempt_event_result
+    CREATE INDEX ix_scan_attempt_event_result ON public.scan_attempt USING btree (event_id, result)
+[scan_attempt] ix_scan_attempt_event_scan
+    CREATE INDEX ix_scan_attempt_event_scan ON public.scan_attempt USING btree (scan_id)
+[scan_attempt] ix_scan_attempt_org_id
+    CREATE INDEX ix_scan_attempt_org_id ON public.scan_attempt USING btree (org_id)
+[scan_attempt] scan_attempt_pkey
+    CREATE UNIQUE INDEX scan_attempt_pkey ON public.scan_attempt USING btree (id)
+[site] ix_site_org_id
+    CREATE INDEX ix_site_org_id ON public.site USING btree (org_id)
+[site] site_pkey
+    CREATE UNIQUE INDEX site_pkey ON public.site USING btree (id)
+[ticket] ix_ticket_event_status
+    CREATE INDEX ix_ticket_event_status ON public.ticket USING btree (event_id, status)
+[ticket] ix_ticket_org_id
+    CREATE INDEX ix_ticket_org_id ON public.ticket USING btree (org_id)
+[ticket] ticket_pkey
+    CREATE UNIQUE INDEX ticket_pkey ON public.ticket USING btree (id)
+[ticket] uq_ticket_event_code
+    CREATE UNIQUE INDEX uq_ticket_event_code ON public.ticket USING btree (event_id, code)

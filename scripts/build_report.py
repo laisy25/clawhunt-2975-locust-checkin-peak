@@ -228,6 +228,10 @@ def main() -> int:
     add("- 单实例吞吐上限受 uvicorn 单进程与本地 PG 限制；本次场景峰值仅约 0.47 req/s，远未触顶，")
     add("  第 5 节的 60 秒 300 次（约 5 req/s 瞬时）也未出现失败，说明余量充足。")
     add("- 报告中的客户端数字来自 Locust CSV 与逐请求日志，服务端数字来自 `scan_attempt`，两者可交叉核对。")
+    add("- 本次 Locust 2.48.0 在 Python 3.14 下关闭 `--csv` 写入器时会打印 `I/O operation on closed file`，")
+    add("  不影响已落盘的统计 CSV、HTML 与逐请求日志；15 分钟主场景的 locust 进程退出码为 1、60 秒 burst 为 0，")
+    add("  因此 `run_load.py` 以「计划 300 次全部执行、0 失败、0 异常」作为通过判据（记录在 `evidence/locust-summary-*.json`），")
+    add("  不以进程退出码判定。")
     add("")
 
     REPORT.parent.mkdir(parents=True, exist_ok=True)

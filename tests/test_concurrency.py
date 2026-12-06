@@ -82,9 +82,13 @@ def test_parallel_retries_of_one_scan_id_create_one_checkin(event):
     scan_id = f"retry-{uuid.uuid4().hex}"
     outcomes = _run_parallel(8, lambda _i: _scan(event, "TIX-A-002", scan_id))
 
-    accepted = [o for o in outcomes if o.status == "accepted"]
-    assert len(accepted) == 1
-    assert {o.checkin_id for o in outcomes} == {accepted[0].checkin_id}
+    # Exactly one request wins; the others are answered either as "duplicate"
+    # (they hit the ticket fast path) or as a replay of the same scan_id
+    # (status accepted + replayed=True).  In every case it is the same check-in.
+    first_wins = [o for o in outcomes if o.status == "accepted" and not o.replayed]
+    assert len(first_wins) == 1
+    assert all(o.status in ("accepted", "duplicate") for o in outcomes)
+    assert {o.checkin_id for o in outcomes} == {first_wins[0].checkin_id}
     assert _counts()["checkins"] == 1
     assert _counts()["interactions"] == 1
 

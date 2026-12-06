@@ -1,0 +1,59 @@
+{
+ "tag": "burst",
+ "locust": {
+  "requests": 300,
+  "failures": 0,
+  "median_ms": 10.0,
+  "p95_ms": 15.0,
+  "p99_ms": 25.0,
+  "max_ms": 31.991500000003725,
+  "rps": 5.005126322586931,
+  "failures_detail": null
+ },
+ "locust_exit_code": 0,
+ "client_requests_logged": 300,
+ "client_p50_ms": 9.693499974673614,
+ "client_p95_ms": 14.832000015303493,
+ "client_p99_ms": 25.09420001297258,
+ "client_max_ms": 31.991500000003725,
+ "server_p50_ms": 6.37,
+ "server_p95_ms": 9.72,
+ "server_p99_ms": 20.91,
+ "by_kind": {
+  "valid": {
+   "requests": 279,
+   "status_codes": [
+    201
+   ],
+   "p50_ms": 9.774700010893866,
+   "p95_ms": 14.283199998317286,
+   "p99_ms": 25.09420001297258,
+   "max_ms": 31.991500000003725
+  },
+  "duplicate": {
+   "requests": 15,
+   "status_codes": [
+    200
+   ],
+   "p50_ms": 10.215200018137693,
+   "p95_ms": 17.76139999856241,
+   "p99_ms": 17.76139999856241,
+   "max_ms": 17.76139999856241
+  },
+  "cancelled": {
+   "requests": 6,
+   "status_codes": [
+    409
+   ],
+   "p50_ms": 7.160699984524399,
+   "p95_ms": 8.2288000266999,
+   "p99_ms": 8.2288000266999,
+   "max_ms": 8.2288000266999
+  }
+ },
+ "exceptions": [],
+ "failures_csv": "C:\\Users\\36315\\Documents\\deepseek-harness\\default-workspace\\deliveries\\clawhunt-2975\\evidence\\locust-burst_failures.csv",
+ "planned_scans": 300,
+ "ok": true,
+ "verdict": "300/300 planned scans executed, 0 failures"
+}

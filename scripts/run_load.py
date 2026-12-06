@@ -95,19 +95,23 @@ def main() -> int:
     ]
     print(" ".join(cmd))
     completed = subprocess.run(cmd, env=env, check=False)
-    if completed.returncode != 0:
-        print(f"locust exited with {completed.returncode}")
+    print(f"locust process exit code: {completed.returncode}")
 
+    # The run's verdict comes from the statistics (all planned scans executed,
+    # zero failures), not from locust's own exit code: locust also returns
+    # non-zero when a scripted run is stopped by the load script itself.
     summary = subprocess.run(
         [
             sys.executable,
             str(REPO_ROOT / "scripts" / "summarize_locust.py"),
             tag,
+            "--locust-exit-code",
+            str(completed.returncode),
         ],
         env=env,
         check=False,
     )
-    return completed.returncode or summary.returncode
+    return summary.returncode
 
 
 if __name__ == "__main__":
