@@ -24,6 +24,7 @@ scripts/init_db.py      建表并打印部分唯一索引（DDL 可核对）
 scripts/seed_event.py   固定随机种子，生成 285 票/活动 + 300 次扫码计划（plan-scenario/plan-burst.json）
 scripts/run_load.py     两个 profile：scenario（300 次/900 秒，密度递增）、burst（300 次/60 秒）
 scripts/verify_idempotency.py  逐条对齐计划与库内结果的 8 项检查
+scripts/export_scan_results.py 导出 300 行/活动的逐条结果 CSV（evidence/scan-results-*.csv）
 scripts/summarize_locust.py    Locust CSV + 逐请求日志 → JSON
 scripts/build_report.py        由证据文件重新生成 reports/checkin-load-report.md
 tests/                  19 条 pytest 用例（真库、真并发）
@@ -49,6 +50,7 @@ python -m uvicorn app.main:app --host 127.0.0.1 --port 8801
 python scripts/run_load.py scenario
 python scripts/run_load.py burst    # 60 秒瞬时涌入，约 1 分钟
 python scripts/verify_idempotency.py   # 幂等/取消票/互动记录，退出码非 0 即不通过
+python scripts/export_scan_results.py  # 逐条 300 行结果 CSV
 python scripts/build_report.py         # 重新生成报告
 ```
 

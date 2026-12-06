@@ -4,11 +4,13 @@ Everything in the report comes from a file that a re-run regenerates:
   evidence/seed-summary.txt        fixtures + scan plan
   evidence/locust-summary-*.json   client-side numbers (Locust)
   evidence/idempotency.json        database-side checks
+  evidence/scan-results-*.csv      per-scan result table (300 rows/event)
   scan_attempt.latency_ms          server-side numbers (this script queries PG)
 """
 
 from __future__ import annotations
 
+import csv
 import json
 import sys
 from datetime import datetime
@@ -34,6 +36,14 @@ def load_json(path: Path):
     if not path.is_file():
         return None
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def per_scan_rows(tag: str, kinds: tuple[str, ...]) -> list[dict]:
+    path = EVIDENCE / f"scan-results-{tag}.csv"
+    if not path.is_file():
+        return []
+    with path.open(encoding="utf-8", newline="") as handle:
+        return [row for row in csv.DictReader(handle) if row["plan_kind"] in kinds]
 
 
 def fmt(value: float | None, digits: int = 1) -> str:
@@ -120,7 +130,7 @@ def main() -> int:
         add("| 指标 | 数值 |")
         add("| --- | --- |")
         add(f"| 请求数 | {loc['requests']} |")
-        add(f"| 失败数（按预期状态码逐条校验） | {loc['failures']} |")
+        add(f"| 非预期失败数（按预期状态码逐条校验；409 为预期拒绝，不计入） | {loc['failures']} |")
         add(f"| 中位数 P50 | {fmt(loc['median_ms'])} ms |")
         add(f"| **P95** | **{fmt(loc['p95_ms'])} ms** |")
         add(f"| P99 | {fmt(loc['p99_ms'])} ms |")
@@ -169,6 +179,23 @@ def main() -> int:
         add("缺少 `evidence/idempotency.json`，请先跑 `python scripts/verify_idempotency.py`。")
         add("")
 
+    dup_rows = per_scan_rows("scenario", ("duplicate", "cancelled"))
+    if dup_rows:
+        add("### 5% 重复扫码与 2% 取消票逐条结果（主场景）")
+        add("")
+        add("| 计划序号 | 票号 | 类别 | 预期结果 | 审计结果 | 服务端耗时(ms) |")
+        add("| --- | --- | --- | --- | --- | --- |")
+        for row in dup_rows:
+            label = "重复扫码" if row["plan_kind"] == "duplicate" else "已取消票"
+            add(
+                f"| {row['index']} | {row['ticket_code']} | {label} | {row['expected_result']} "
+                f"| {row['attempt_result']}{'/' + row['attempt_reason'] if row['attempt_reason'] else ''} "
+                f"| {row['latency_ms']} |"
+            )
+        add("")
+        add("全部 300 行见 `evidence/scan-results-scenario.csv`（含首次有效扫码与服务端耗时）。")
+        add("")
+
     add("## 4. 服务端视角耗时")
     add("")
     add("`scan_attempt.latency_ms`（每次扫码决策在服务内的耗时，不含网络与序列化）：")
@@ -195,7 +222,7 @@ def main() -> int:
         loc = burst["locust"]
         add("| 指标 | 数值 |")
         add("| --- | --- |")
-        add(f"| 请求数 / 失败数 | {loc['requests']} / {loc['failures']} |")
+        add(f"| 请求数 / 非预期失败数 | {loc['requests']} / {loc['failures']} |")
         add(f"| P50 / P95 / P99 | {fmt(loc['median_ms'])} / {fmt(loc['p95_ms'])} / {fmt(loc['p99_ms'])} ms |")
         add(f"| 最大 | {fmt(loc['max_ms'])} ms |")
         add(f"| 吞吐 | {fmt(loc['rps'], 2)} req/s |")
@@ -216,6 +243,7 @@ def main() -> int:
     add("python scripts/run_load.py scenario  # 15 分钟主场景（900 秒窗口）")
     add("python scripts/run_load.py burst     # 60 秒瞬时涌入")
     add("python scripts/verify_idempotency.py # 幂等/取消票/互动记录逐条对齐")
+    add("python scripts/export_scan_results.py # 逐条 300 行结果 CSV")
     add("python scripts/build_report.py       # 重新生成本报告")
     add("```")
     add("")
@@ -223,6 +251,8 @@ def main() -> int:
     add("## 7. 结论与已知边界")
     add("")
     add("- P95 结论见第 2 节；重复扫码未产生第二条签到记录，已取消票 6/6 被拒绝并留审计，互动记录与签到一一对应。")
+    add("- 客户环境复测的通过判据：独立压测机上按本场景跑满 300 次/900 秒，要求 P95 < 500 ms、")
+    add("  `checkin_record` 无同票重复行、6/6 取消票 409、互动与签到 1:1；任一项不满足即不通过。")
     add("- 压测机、被测服务与数据库同机（本机限制：无 Docker、无云账号、无独立压测机），因此数字偏乐观；")
     add("  真实部署建议在客户环境用独立压测机，uvicorn 多 worker + 连接池/PgBouncer 后复测，再以本报告为基线对比。")
     add("- 单实例吞吐上限受 uvicorn 单进程与本地 PG 限制；本次场景峰值仅约 0.47 req/s，远未触顶，")

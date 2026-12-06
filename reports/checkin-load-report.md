@@ -1,6 +1,6 @@
 # 会员空间平台 · 活动签到高峰压测报告（S4-PERF-007 / 工单 2975）
 
-- 生成时间：2026-12-06T10:57:02+08:00
+- 生成时间：2026-12-06T11:08:59+08:00
 - 被测服务：本仓库 `app.main:app`（FastAPI + SQLAlchemy 2 + PostgreSQL 16.9），单 uvicorn 进程
 - 压测工具：Locust 2.48.0（headless，脚本 `locust/locustfile.py`）
 - **结论：300 次扫码 / 15 分钟内，签到接口 P95 = 20.0 ms → P95 < 500 ms：达标**
@@ -32,7 +32,7 @@ Locust 主场景（`POST /api/v1/checkins`，客户端侧统计）：
 | 指标 | 数值 |
 | --- | --- |
 | 请求数 | 300 |
-| 失败数（按预期状态码逐条校验） | 0 |
+| 非预期失败数（按预期状态码逐条校验；409 为预期拒绝，不计入） | 0 |
 | 中位数 P50 | 10.0 ms |
 | **P95** | **20.0 ms** |
 | P99 | 100.0 ms |
@@ -79,6 +79,34 @@ Locust 主场景（`POST /api/v1/checkins`，客户端侧统计）：
 
 总体：全部通过（证据 `evidence/idempotency.json`）。
 
+### 5% 重复扫码与 2% 取消票逐条结果（主场景）
+
+| 计划序号 | 票号 | 类别 | 预期结果 | 审计结果 | 服务端耗时(ms) |
+| --- | --- | --- | --- | --- | --- |
+| 6 | TIX-S284 | 已取消票 | rejected | rejected/TICKET_CANCELLED | 1 |
+| 11 | TIX-S129 | 重复扫码 | duplicate | duplicate | 2 |
+| 18 | TIX-S023 | 重复扫码 | duplicate | duplicate | 2 |
+| 43 | TIX-S177 | 重复扫码 | duplicate | duplicate | 1 |
+| 48 | TIX-S255 | 重复扫码 | duplicate | duplicate | 2 |
+| 58 | TIX-S285 | 已取消票 | rejected | rejected/TICKET_CANCELLED | 9 |
+| 77 | TIX-S170 | 重复扫码 | duplicate | duplicate | 1 |
+| 99 | TIX-S241 | 重复扫码 | duplicate | duplicate | 2 |
+| 115 | TIX-S006 | 重复扫码 | duplicate | duplicate | 2 |
+| 141 | TIX-S185 | 重复扫码 | duplicate | duplicate | 1 |
+| 154 | TIX-S010 | 重复扫码 | duplicate | duplicate | 3 |
+| 168 | TIX-S148 | 重复扫码 | duplicate | duplicate | 2 |
+| 169 | TIX-S145 | 重复扫码 | duplicate | duplicate | 2 |
+| 171 | TIX-S282 | 已取消票 | rejected | rejected/TICKET_CANCELLED | 2 |
+| 172 | TIX-S109 | 重复扫码 | duplicate | duplicate | 5 |
+| 189 | TIX-S283 | 已取消票 | rejected | rejected/TICKET_CANCELLED | 1 |
+| 225 | TIX-S128 | 重复扫码 | duplicate | duplicate | 1 |
+| 264 | TIX-S253 | 重复扫码 | duplicate | duplicate | 3 |
+| 269 | TIX-S023 | 重复扫码 | duplicate | duplicate | 2 |
+| 275 | TIX-S281 | 已取消票 | rejected | rejected/TICKET_CANCELLED | 2 |
+| 297 | TIX-S280 | 已取消票 | rejected | rejected/TICKET_CANCELLED | 1 |
+
+全部 300 行见 `evidence/scan-results-scenario.csv`（含首次有效扫码与服务端耗时）。
+
 ## 4. 服务端视角耗时
 
 `scan_attempt.latency_ms`（每次扫码决策在服务内的耗时，不含网络与序列化）：
@@ -93,7 +121,7 @@ Locust 主场景（`POST /api/v1/checkins`，客户端侧统计）：
 
 | 指标 | 数值 |
 | --- | --- |
-| 请求数 / 失败数 | 300 / 0 |
+| 请求数 / 非预期失败数 | 300 / 0 |
 | P50 / P95 / P99 | 10.0 / 15.0 / 25.0 ms |
 | 最大 | 32.0 ms |
 | 吞吐 | 5.01 req/s |
@@ -110,12 +138,15 @@ python -m pytest                     # 19 条用例，末行 19 passed
 python scripts/run_load.py scenario  # 15 分钟主场景（900 秒窗口）
 python scripts/run_load.py burst     # 60 秒瞬时涌入
 python scripts/verify_idempotency.py # 幂等/取消票/互动记录逐条对齐
+python scripts/export_scan_results.py # 逐条 300 行结果 CSV
 python scripts/build_report.py       # 重新生成本报告
 ```
 
 ## 7. 结论与已知边界
 
 - P95 结论见第 2 节；重复扫码未产生第二条签到记录，已取消票 6/6 被拒绝并留审计，互动记录与签到一一对应。
+- 客户环境复测的通过判据：独立压测机上按本场景跑满 300 次/900 秒，要求 P95 < 500 ms、
+  `checkin_record` 无同票重复行、6/6 取消票 409、互动与签到 1:1；任一项不满足即不通过。
 - 压测机、被测服务与数据库同机（本机限制：无 Docker、无云账号、无独立压测机），因此数字偏乐观；
   真实部署建议在客户环境用独立压测机，uvicorn 多 worker + 连接池/PgBouncer 后复测，再以本报告为基线对比。
 - 单实例吞吐上限受 uvicorn 单进程与本地 PG 限制；本次场景峰值仅约 0.47 req/s，远未触顶，
