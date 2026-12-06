@@ -1,0 +1,1811 @@
+{
+ "event_key": "scenario",
+ "event_id": "5b908a23-b71a-53fe-b04b-ef46e9c59ae5",
+ "org_id": "f34138fe-1ad1-56a3-8548-38299c443121",
+ "site_id": "4a524cee-bbf7-539c-9112-169b186fb0a1",
+ "title": "会员开放日 · 开场前签到高峰（300 人）",
+ "window_seconds": 900,
+ "tickets_issued": 285,
+ "scans": [
+  {
+   "index": 0,
+   "ticket_code": "TIX-S036",
+   "kind": "valid",
+   "scan_id": "S-000-65b35b15fd9b"
+  },
+  {
+   "index": 1,
+   "ticket_code": "TIX-S245",
+   "kind": "valid",
+   "scan_id": "S-001-f34d42a0351c"
+  },
+  {
+   "index": 2,
+   "ticket_code": "TIX-S059",
+   "kind": "valid",
+   "scan_id": "S-002-6fbbf6859940"
+  },
+  {
+   "index": 3,
+   "ticket_code": "TIX-S268",
+   "kind": "valid",
+   "scan_id": "S-003-30c9ca71b948"
+  },
+  {
+   "index": 4,
+   "ticket_code": "TIX-S094",
+   "kind": "valid",
+   "scan_id": "S-004-67960c066ed4"
+  },
+  {
+   "index": 5,
+   "ticket_code": "TIX-S227",
+   "kind": "valid",
+   "scan_id": "S-005-b613ac56fa97"
+  },
+  {
+   "index": 6,
+   "ticket_code": "TIX-S284",
+   "kind": "cancelled",
+   "scan_id": "S-006-d0439b61ee78"
+  },
+  {
+   "index": 7,
+   "ticket_code": "TIX-S118",
+   "kind": "valid",
+   "scan_id": "S-007-7a5292b1141c"
+  },
+  {
+   "index": 8,
+   "ticket_code": "TIX-S129",
+   "kind": "valid",
+   "scan_id": "S-008-d17b76df9e0d"
+  },
+  {
+   "index": 9,
+   "ticket_code": "TIX-S062",
+   "kind": "valid",
+   "scan_id": "S-009-9411f3d2e65c"
+  },
+  {
+   "index": 10,
+   "ticket_code": "TIX-S023",
+   "kind": "valid",
+   "scan_id": "S-010-97fc848f9c1a"
+  },
+  {
+   "index": 11,
+   "ticket_code": "TIX-S129",
+   "kind": "duplicate",
+   "scan_id": "S-011-a37fc2263c5f"
+  },
+  {
+   "index": 12,
+   "ticket_code": "TIX-S158",
+   "kind": "valid",
+   "scan_id": "S-012-01e7d392c6f3"
+  },
+  {
+   "index": 13,
+   "ticket_code": "TIX-S275",
+   "kind": "valid",
+   "scan_id": "S-013-0a8d0434dd56"
+  },
+  {
+   "index": 14,
+   "ticket_code": "TIX-S125",
+   "kind": "valid",
+   "scan_id": "S-014-ec696438680b"
+  },
+  {
+   "index": 15,
+   "ticket_code": "TIX-S098",
+   "kind": "valid",
+   "scan_id": "S-015-ca832c00d029"
+  },
+  {
+   "index": 16,
+   "ticket_code": "TIX-S155",
+   "kind": "valid",
+   "scan_id": "S-016-9019d047338e"
+  },
+  {
+   "index": 17,
+   "ticket_code": "TIX-S177",
+   "kind": "valid",
+   "scan_id": "S-017-bd1c49fa9d73"
+  },
+  {
+   "index": 18,
+   "ticket_code": "TIX-S023",
+   "kind": "duplicate",
+   "scan_id": "S-018-210f08622774"
+  },
+  {
+   "index": 19,
+   "ticket_code": "TIX-S241",
+   "kind": "valid",
+   "scan_id": "S-019-002e5c226283"
+  },
+  {
+   "index": 20,
+   "ticket_code": "TIX-S073",
+   "kind": "valid",
+   "scan_id": "S-020-81758488cc61"
+  },
+  {
+   "index": 21,
+   "ticket_code": "TIX-S272",
+   "kind": "valid",
+   "scan_id": "S-021-ba14172d1de1"
+  },
+  {
+   "index": 22,
+   "ticket_code": "TIX-S168",
+   "kind": "valid",
+   "scan_id": "S-022-44d40287d636"
+  },
+  {
+   "index": 23,
+   "ticket_code": "TIX-S215",
+   "kind": "valid",
+   "scan_id": "S-023-f6a3a55256f0"
+  },
+  {
+   "index": 24,
+   "ticket_code": "TIX-S057",
+   "kind": "valid",
+   "scan_id": "S-024-ce4e464d4a28"
+  },
+  {
+   "index": 25,
+   "ticket_code": "TIX-S198",
+   "kind": "valid",
+   "scan_id": "S-025-20cb3a791c05"
+  },
+  {
+   "index": 26,
+   "ticket_code": "TIX-S150",
+   "kind": "valid",
+   "scan_id": "S-026-2e3f557cb4af"
+  },
+  {
+   "index": 27,
+   "ticket_code": "TIX-S207",
+   "kind": "valid",
+   "scan_id": "S-027-f44ce0f40c8a"
+  },
+  {
+   "index": 28,
+   "ticket_code": "TIX-S271",
+   "kind": "valid",
+   "scan_id": "S-028-4f85f856353c"
+  },
+  {
+   "index": 29,
+   "ticket_code": "TIX-S226",
+   "kind": "valid",
+   "scan_id": "S-029-e8291b4c6b46"
+  },
+  {
+   "index": 30,
+   "ticket_code": "TIX-S058",
+   "kind": "valid",
+   "scan_id": "S-030-8c9060c94679"
+  },
+  {
+   "index": 31,
+   "ticket_code": "TIX-S044",
+   "kind": "valid",
+   "scan_id": "S-031-c6cc02c16427"
+  },
+  {
+   "index": 32,
+   "ticket_code": "TIX-S113",
+   "kind": "valid",
+   "scan_id": "S-032-da0e4495502b"
+  },
+  {
+   "index": 33,
+   "ticket_code": "TIX-S081",
+   "kind": "valid",
+   "scan_id": "S-033-8b45f94afd9f"
+  },
+  {
+   "index": 34,
+   "ticket_code": "TIX-S233",
+   "kind": "valid",
+   "scan_id": "S-034-b34fc7961878"
+  },
+  {
+   "index": 35,
+   "ticket_code": "TIX-S050",
+   "kind": "valid",
+   "scan_id": "S-035-c47a41f6f97d"
+  },
+  {
+   "index": 36,
+   "ticket_code": "TIX-S149",
+   "kind": "valid",
+   "scan_id": "S-036-04bc602d5463"
+  },
+  {
+   "index": 37,
+   "ticket_code": "TIX-S006",
+   "kind": "valid",
+   "scan_id": "S-037-d905fa66bd0c"
+  },
+  {
+   "index": 38,
+   "ticket_code": "TIX-S109",
+   "kind": "valid",
+   "scan_id": "S-038-513bfd7c379a"
+  },
+  {
+   "index": 39,
+   "ticket_code": "TIX-S054",
+   "kind": "valid",
+   "scan_id": "S-039-a7b7ff9fab52"
+  },
+  {
+   "index": 40,
+   "ticket_code": "TIX-S186",
+   "kind": "valid",
+   "scan_id": "S-040-a2f7abfa0c23"
+  },
+  {
+   "index": 41,
+   "ticket_code": "TIX-S255",
+   "kind": "valid",
+   "scan_id": "S-041-073524768246"
+  },
+  {
+   "index": 42,
+   "ticket_code": "TIX-S176",
+   "kind": "valid",
+   "scan_id": "S-042-0ef3a10e22e7"
+  },
+  {
+   "index": 43,
+   "ticket_code": "TIX-S177",
+   "kind": "duplicate",
+   "scan_id": "S-043-8cb7da6d4cda"
+  },
+  {
+   "index": 44,
+   "ticket_code": "TIX-S170",
+   "kind": "valid",
+   "scan_id": "S-044-c09679b0fc5c"
+  },
+  {
+   "index": 45,
+   "ticket_code": "TIX-S089",
+   "kind": "valid",
+   "scan_id": "S-045-e64c24767ca0"
+  },
+  {
+   "index": 46,
+   "ticket_code": "TIX-S181",
+   "kind": "valid",
+   "scan_id": "S-046-e58721da1eb6"
+  },
+  {
+   "index": 47,
+   "ticket_code": "TIX-S246",
+   "kind": "valid",
+   "scan_id": "S-047-d102952bfe8c"
+  },
+  {
+   "index": 48,
+   "ticket_code": "TIX-S255",
+   "kind": "duplicate",
+   "scan_id": "S-048-9ec8a390f6b8"
+  },
+  {
+   "index": 49,
+   "ticket_code": "TIX-S278",
+   "kind": "valid",
+   "scan_id": "S-049-09f3d66b3d8a"
+  },
+  {
+   "index": 50,
+   "ticket_code": "TIX-S175",
+   "kind": "valid",
+   "scan_id": "S-050-03a8a246700b"
+  },
+  {
+   "index": 51,
+   "ticket_code": "TIX-S201",
+   "kind": "valid",
+   "scan_id": "S-051-fe59fe46842c"
+  },
+  {
+   "index": 52,
+   "ticket_code": "TIX-S214",
+   "kind": "valid",
+   "scan_id": "S-052-15e25ec8921e"
+  },
+  {
+   "index": 53,
+   "ticket_code": "TIX-S193",
+   "kind": "valid",
+   "scan_id": "S-053-51d55218ef2e"
+  },
+  {
+   "index": 54,
+   "ticket_code": "TIX-S033",
+   "kind": "valid",
+   "scan_id": "S-054-8975708671e3"
+  },
+  {
+   "index": 55,
+   "ticket_code": "TIX-S183",
+   "kind": "valid",
+   "scan_id": "S-055-0642d27e1da2"
+  },
+  {
+   "index": 56,
+   "ticket_code": "TIX-S262",
+   "kind": "valid",
+   "scan_id": "S-056-886a3ec52fac"
+  },
+  {
+   "index": 57,
+   "ticket_code": "TIX-S210",
+   "kind": "valid",
+   "scan_id": "S-057-d4f821d984b9"
+  },
+  {
+   "index": 58,
+   "ticket_code": "TIX-S285",
+   "kind": "cancelled",
+   "scan_id": "S-058-1a5050ee2009"
+  },
+  {
+   "index": 59,
+   "ticket_code": "TIX-S045",
+   "kind": "valid",
+   "scan_id": "S-059-5cb55bfa8aad"
+  },
+  {
+   "index": 60,
+   "ticket_code": "TIX-S066",
+   "kind": "valid",
+   "scan_id": "S-060-ff5692ac1cc2"
+  },
+  {
+   "index": 61,
+   "ticket_code": "TIX-S230",
+   "kind": "valid",
+   "scan_id": "S-061-bd4426e774a7"
+  },
+  {
+   "index": 62,
+   "ticket_code": "TIX-S171",
+   "kind": "valid",
+   "scan_id": "S-062-b2732fec4d64"
+  },
+  {
+   "index": 63,
+   "ticket_code": "TIX-S179",
+   "kind": "valid",
+   "scan_id": "S-063-4fa62ddf91ee"
+  },
+  {
+   "index": 64,
+   "ticket_code": "TIX-S084",
+   "kind": "valid",
+   "scan_id": "S-064-b8ba08a92851"
+  },
+  {
+   "index": 65,
+   "ticket_code": "TIX-S091",
+   "kind": "valid",
+   "scan_id": "S-065-981d8ddf25a8"
+  },
+  {
+   "index": 66,
+   "ticket_code": "TIX-S135",
+   "kind": "valid",
+   "scan_id": "S-066-186f7b565b44"
+  },
+  {
+   "index": 67,
+   "ticket_code": "TIX-S092",
+   "kind": "valid",
+   "scan_id": "S-067-c7ecff24a80b"
+  },
+  {
+   "index": 68,
+   "ticket_code": "TIX-S202",
+   "kind": "valid",
+   "scan_id": "S-068-1f481a5da9f7"
+  },
+  {
+   "index": 69,
+   "ticket_code": "TIX-S074",
+   "kind": "valid",
+   "scan_id": "S-069-ae1936821dd0"
+  },
+  {
+   "index": 70,
+   "ticket_code": "TIX-S263",
+   "kind": "valid",
+   "scan_id": "S-070-b55f9ba353af"
+  },
+  {
+   "index": 71,
+   "ticket_code": "TIX-S102",
+   "kind": "valid",
+   "scan_id": "S-071-3bbc06e13cbc"
+  },
+  {
+   "index": 72,
+   "ticket_code": "TIX-S112",
+   "kind": "valid",
+   "scan_id": "S-072-3d99bd2817c3"
+  },
+  {
+   "index": 73,
+   "ticket_code": "TIX-S068",
+   "kind": "valid",
+   "scan_id": "S-073-720037c55546"
+  },
+  {
+   "index": 74,
+   "ticket_code": "TIX-S020",
+   "kind": "valid",
+   "scan_id": "S-074-32402e5a1235"
+  },
+  {
+   "index": 75,
+   "ticket_code": "TIX-S239",
+   "kind": "valid",
+   "scan_id": "S-075-49568334714b"
+  },
+  {
+   "index": 76,
+   "ticket_code": "TIX-S034",
+   "kind": "valid",
+   "scan_id": "S-076-6cf15a27839b"
+  },
+  {
+   "index": 77,
+   "ticket_code": "TIX-S170",
+   "kind": "duplicate",
+   "scan_id": "S-077-b51af7323178"
+  },
+  {
+   "index": 78,
+   "ticket_code": "TIX-S047",
+   "kind": "valid",
+   "scan_id": "S-078-a31e33a658b9"
+  },
+  {
+   "index": 79,
+   "ticket_code": "TIX-S146",
+   "kind": "valid",
+   "scan_id": "S-079-2bcea0284d86"
+  },
+  {
+   "index": 80,
+   "ticket_code": "TIX-S095",
+   "kind": "valid",
+   "scan_id": "S-080-1c34626272f6"
+  },
+  {
+   "index": 81,
+   "ticket_code": "TIX-S090",
+   "kind": "valid",
+   "scan_id": "S-081-7ac685f1cc60"
+  },
+  {
+   "index": 82,
+   "ticket_code": "TIX-S103",
+   "kind": "valid",
+   "scan_id": "S-082-134abcde8840"
+  },
+  {
+   "index": 83,
+   "ticket_code": "TIX-S148",
+   "kind": "valid",
+   "scan_id": "S-083-78f75e7585ba"
+  },
+  {
+   "index": 84,
+   "ticket_code": "TIX-S004",
+   "kind": "valid",
+   "scan_id": "S-084-a67e28c79f7f"
+  },
+  {
+   "index": 85,
+   "ticket_code": "TIX-S061",
+   "kind": "valid",
+   "scan_id": "S-085-e9494d579a0f"
+  },
+  {
+   "index": 86,
+   "ticket_code": "TIX-S236",
+   "kind": "valid",
+   "scan_id": "S-086-0bc0c41fb432"
+  },
+  {
+   "index": 87,
+   "ticket_code": "TIX-S067",
+   "kind": "valid",
+   "scan_id": "S-087-9a53a30a70fa"
+  },
+  {
+   "index": 88,
+   "ticket_code": "TIX-S266",
+   "kind": "valid",
+   "scan_id": "S-088-07be2a19dab0"
+  },
+  {
+   "index": 89,
+   "ticket_code": "TIX-S273",
+   "kind": "valid",
+   "scan_id": "S-089-c1dbb140ea8d"
+  },
+  {
+   "index": 90,
+   "ticket_code": "TIX-S075",
+   "kind": "valid",
+   "scan_id": "S-090-2f6dce4d51a7"
+  },
+  {
+   "index": 91,
+   "ticket_code": "TIX-S185",
+   "kind": "valid",
+   "scan_id": "S-091-74f4387de4a1"
+  },
+  {
+   "index": 92,
+   "ticket_code": "TIX-S064",
+   "kind": "valid",
+   "scan_id": "S-092-d1ec173dfa0a"
+  },
+  {
+   "index": 93,
+   "ticket_code": "TIX-S025",
+   "kind": "valid",
+   "scan_id": "S-093-1ec488bbd293"
+  },
+  {
+   "index": 94,
+   "ticket_code": "TIX-S065",
+   "kind": "valid",
+   "scan_id": "S-094-6a7221b97377"
+  },
+  {
+   "index": 95,
+   "ticket_code": "TIX-S042",
+   "kind": "valid",
+   "scan_id": "S-095-ea2a68b93ef4"
+  },
+  {
+   "index": 96,
+   "ticket_code": "TIX-S076",
+   "kind": "valid",
+   "scan_id": "S-096-89bcc1b0619e"
+  },
+  {
+   "index": 97,
+   "ticket_code": "TIX-S013",
+   "kind": "valid",
+   "scan_id": "S-097-7d574b4212f7"
+  },
+  {
+   "index": 98,
+   "ticket_code": "TIX-S017",
+   "kind": "valid",
+   "scan_id": "S-098-a12c1fa86043"
+  },
+  {
+   "index": 99,
+   "ticket_code": "TIX-S241",
+   "kind": "duplicate",
+   "scan_id": "S-099-488e69bddeac"
+  },
+  {
+   "index": 100,
+   "ticket_code": "TIX-S225",
+   "kind": "valid",
+   "scan_id": "S-100-9980d458715b"
+  },
+  {
+   "index": 101,
+   "ticket_code": "TIX-S087",
+   "kind": "valid",
+   "scan_id": "S-101-fd09aa06062a"
+  },
+  {
+   "index": 102,
+   "ticket_code": "TIX-S043",
+   "kind": "valid",
+   "scan_id": "S-102-bcd807debcc3"
+  },
+  {
+   "index": 103,
+   "ticket_code": "TIX-S228",
+   "kind": "valid",
+   "scan_id": "S-103-391b9b9e2d6e"
+  },
+  {
+   "index": 104,
+   "ticket_code": "TIX-S117",
+   "kind": "valid",
+   "scan_id": "S-104-174e22731da7"
+  },
+  {
+   "index": 105,
+   "ticket_code": "TIX-S145",
+   "kind": "valid",
+   "scan_id": "S-105-d57060360681"
+  },
+  {
+   "index": 106,
+   "ticket_code": "TIX-S021",
+   "kind": "valid",
+   "scan_id": "S-106-7ce19cee33d8"
+  },
+  {
+   "index": 107,
+   "ticket_code": "TIX-S035",
+   "kind": "valid",
+   "scan_id": "S-107-4986f4eaf46d"
+  },
+  {
+   "index": 108,
+   "ticket_code": "TIX-S022",
+   "kind": "valid",
+   "scan_id": "S-108-f7272f8c3ccd"
+  },
+  {
+   "index": 109,
+   "ticket_code": "TIX-S231",
+   "kind": "valid",
+   "scan_id": "S-109-37a2720a0236"
+  },
+  {
+   "index": 110,
+   "ticket_code": "TIX-S157",
+   "kind": "valid",
+   "scan_id": "S-110-fb17d70956c8"
+  },
+  {
+   "index": 111,
+   "ticket_code": "TIX-S039",
+   "kind": "valid",
+   "scan_id": "S-111-fba397506d34"
+  },
+  {
+   "index": 112,
+   "ticket_code": "TIX-S187",
+   "kind": "valid",
+   "scan_id": "S-112-ac5c1cf2f610"
+  },
+  {
+   "index": 113,
+   "ticket_code": "TIX-S080",
+   "kind": "valid",
+   "scan_id": "S-113-d6fa8c7b7855"
+  },
+  {
+   "index": 114,
+   "ticket_code": "TIX-S143",
+   "kind": "valid",
+   "scan_id": "S-114-c2e2ce49c7f4"
+  },
+  {
+   "index": 115,
+   "ticket_code": "TIX-S006",
+   "kind": "duplicate",
+   "scan_id": "S-115-8a0c679dc581"
+  },
+  {
+   "index": 116,
+   "ticket_code": "TIX-S010",
+   "kind": "valid",
+   "scan_id": "S-116-38d89169f306"
+  },
+  {
+   "index": 117,
+   "ticket_code": "TIX-S048",
+   "kind": "valid",
+   "scan_id": "S-117-8baa314f1d5b"
+  },
+  {
+   "index": 118,
+   "ticket_code": "TIX-S009",
+   "kind": "valid",
+   "scan_id": "S-118-7c8f076faa85"
+  },
+  {
+   "index": 119,
+   "ticket_code": "TIX-S274",
+   "kind": "valid",
+   "scan_id": "S-119-376ca4c542ec"
+  },
+  {
+   "index": 120,
+   "ticket_code": "TIX-S137",
+   "kind": "valid",
+   "scan_id": "S-120-a731e144d402"
+  },
+  {
+   "index": 121,
+   "ticket_code": "TIX-S196",
+   "kind": "valid",
+   "scan_id": "S-121-1b52138967c7"
+  },
+  {
+   "index": 122,
+   "ticket_code": "TIX-S222",
+   "kind": "valid",
+   "scan_id": "S-122-c72b22de59c6"
+  },
+  {
+   "index": 123,
+   "ticket_code": "TIX-S108",
+   "kind": "valid",
+   "scan_id": "S-123-f7d51c36449f"
+  },
+  {
+   "index": 124,
+   "ticket_code": "TIX-S105",
+   "kind": "valid",
+   "scan_id": "S-124-f85e08c09494"
+  },
+  {
+   "index": 125,
+   "ticket_code": "TIX-S055",
+   "kind": "valid",
+   "scan_id": "S-125-8a72413a42a1"
+  },
+  {
+   "index": 126,
+   "ticket_code": "TIX-S237",
+   "kind": "valid",
+   "scan_id": "S-126-1c36f26e918d"
+  },
+  {
+   "index": 127,
+   "ticket_code": "TIX-S162",
+   "kind": "valid",
+   "scan_id": "S-127-d0604e16f91b"
+  },
+  {
+   "index": 128,
+   "ticket_code": "TIX-S253",
+   "kind": "valid",
+   "scan_id": "S-128-fda59525cffd"
+  },
+  {
+   "index": 129,
+   "ticket_code": "TIX-S132",
+   "kind": "valid",
+   "scan_id": "S-129-6645af737462"
+  },
+  {
+   "index": 130,
+   "ticket_code": "TIX-S082",
+   "kind": "valid",
+   "scan_id": "S-130-32bbbf165ea3"
+  },
+  {
+   "index": 131,
+   "ticket_code": "TIX-S126",
+   "kind": "valid",
+   "scan_id": "S-131-efaf12de5076"
+  },
+  {
+   "index": 132,
+   "ticket_code": "TIX-S069",
+   "kind": "valid",
+   "scan_id": "S-132-fc39587f8545"
+  },
+  {
+   "index": 133,
+   "ticket_code": "TIX-S213",
+   "kind": "valid",
+   "scan_id": "S-133-961f0856d044"
+  },
+  {
+   "index": 134,
+   "ticket_code": "TIX-S191",
+   "kind": "valid",
+   "scan_id": "S-134-38067377a720"
+  },
+  {
+   "index": 135,
+   "ticket_code": "TIX-S041",
+   "kind": "valid",
+   "scan_id": "S-135-de5977210b99"
+  },
+  {
+   "index": 136,
+   "ticket_code": "TIX-S204",
+   "kind": "valid",
+   "scan_id": "S-136-96fbdfd040df"
+  },
+  {
+   "index": 137,
+   "ticket_code": "TIX-S203",
+   "kind": "valid",
+   "scan_id": "S-137-fbe3119298fd"
+  },
+  {
+   "index": 138,
+   "ticket_code": "TIX-S114",
+   "kind": "valid",
+   "scan_id": "S-138-185fc3745850"
+  },
+  {
+   "index": 139,
+   "ticket_code": "TIX-S232",
+   "kind": "valid",
+   "scan_id": "S-139-1009961db5ea"
+  },
+  {
+   "index": 140,
+   "ticket_code": "TIX-S199",
+   "kind": "valid",
+   "scan_id": "S-140-f48f1a2e4f9a"
+  },
+  {
+   "index": 141,
+   "ticket_code": "TIX-S185",
+   "kind": "duplicate",
+   "scan_id": "S-141-8c8860599060"
+  },
+  {
+   "index": 142,
+   "ticket_code": "TIX-S277",
+   "kind": "valid",
+   "scan_id": "S-142-34ea4d1a7e9a"
+  },
+  {
+   "index": 143,
+   "ticket_code": "TIX-S130",
+   "kind": "valid",
+   "scan_id": "S-143-96e43fc70379"
+  },
+  {
+   "index": 144,
+   "ticket_code": "TIX-S221",
+   "kind": "valid",
+   "scan_id": "S-144-2035ad6075da"
+  },
+  {
+   "index": 145,
+   "ticket_code": "TIX-S265",
+   "kind": "valid",
+   "scan_id": "S-145-9b9d95191e80"
+  },
+  {
+   "index": 146,
+   "ticket_code": "TIX-S173",
+   "kind": "valid",
+   "scan_id": "S-146-152b8581d8a8"
+  },
+  {
+   "index": 147,
+   "ticket_code": "TIX-S083",
+   "kind": "valid",
+   "scan_id": "S-147-98f65f9fd1fa"
+  },
+  {
+   "index": 148,
+   "ticket_code": "TIX-S151",
+   "kind": "valid",
+   "scan_id": "S-148-77994c62bbcf"
+  },
+  {
+   "index": 149,
+   "ticket_code": "TIX-S096",
+   "kind": "valid",
+   "scan_id": "S-149-f0af42b6c6ae"
+  },
+  {
+   "index": 150,
+   "ticket_code": "TIX-S153",
+   "kind": "valid",
+   "scan_id": "S-150-ca5ac19e8a73"
+  },
+  {
+   "index": 151,
+   "ticket_code": "TIX-S116",
+   "kind": "valid",
+   "scan_id": "S-151-d9d64ce44305"
+  },
+  {
+   "index": 152,
+   "ticket_code": "TIX-S131",
+   "kind": "valid",
+   "scan_id": "S-152-3af392ed61f0"
+  },
+  {
+   "index": 153,
+   "ticket_code": "TIX-S120",
+   "kind": "valid",
+   "scan_id": "S-153-f842e547c5ae"
+  },
+  {
+   "index": 154,
+   "ticket_code": "TIX-S010",
+   "kind": "duplicate",
+   "scan_id": "S-154-d797c8d4508d"
+  },
+  {
+   "index": 155,
+   "ticket_code": "TIX-S161",
+   "kind": "valid",
+   "scan_id": "S-155-281d8ed26a09"
+  },
+  {
+   "index": 156,
+   "ticket_code": "TIX-S002",
+   "kind": "valid",
+   "scan_id": "S-156-e9b19c418b1c"
+  },
+  {
+   "index": 157,
+   "ticket_code": "TIX-S219",
+   "kind": "valid",
+   "scan_id": "S-157-7343f17030d4"
+  },
+  {
+   "index": 158,
+   "ticket_code": "TIX-S011",
+   "kind": "valid",
+   "scan_id": "S-158-6477d9a7fa29"
+  },
+  {
+   "index": 159,
+   "ticket_code": "TIX-S259",
+   "kind": "valid",
+   "scan_id": "S-159-b7171c4f82e4"
+  },
+  {
+   "index": 160,
+   "ticket_code": "TIX-S138",
+   "kind": "valid",
+   "scan_id": "S-160-7c42402189e5"
+  },
+  {
+   "index": 161,
+   "ticket_code": "TIX-S217",
+   "kind": "valid",
+   "scan_id": "S-161-f76adcf974d0"
+  },
+  {
+   "index": 162,
+   "ticket_code": "TIX-S169",
+   "kind": "valid",
+   "scan_id": "S-162-0d93ebb63c92"
+  },
+  {
+   "index": 163,
+   "ticket_code": "TIX-S211",
+   "kind": "valid",
+   "scan_id": "S-163-e88210c69a41"
+  },
+  {
+   "index": 164,
+   "ticket_code": "TIX-S016",
+   "kind": "valid",
+   "scan_id": "S-164-55e2518ed9cf"
+  },
+  {
+   "index": 165,
+   "ticket_code": "TIX-S032",
+   "kind": "valid",
+   "scan_id": "S-165-aef9bcce0c60"
+  },
+  {
+   "index": 166,
+   "ticket_code": "TIX-S249",
+   "kind": "valid",
+   "scan_id": "S-166-7358e1b2ec8f"
+  },
+  {
+   "index": 167,
+   "ticket_code": "TIX-S251",
+   "kind": "valid",
+   "scan_id": "S-167-affd235dfaee"
+  },
+  {
+   "index": 168,
+   "ticket_code": "TIX-S148",
+   "kind": "duplicate",
+   "scan_id": "S-168-f50114a5ad00"
+  },
+  {
+   "index": 169,
+   "ticket_code": "TIX-S145",
+   "kind": "duplicate",
+   "scan_id": "S-169-c4ffac766739"
+  },
+  {
+   "index": 170,
+   "ticket_code": "TIX-S134",
+   "kind": "valid",
+   "scan_id": "S-170-824d3ed1a9c5"
+  },
+  {
+   "index": 171,
+   "ticket_code": "TIX-S282",
+   "kind": "cancelled",
+   "scan_id": "S-171-e0a8b82fa4c7"
+  },
+  {
+   "index": 172,
+   "ticket_code": "TIX-S109",
+   "kind": "duplicate",
+   "scan_id": "S-172-9ec0dc8a975b"
+  },
+  {
+   "index": 173,
+   "ticket_code": "TIX-S174",
+   "kind": "valid",
+   "scan_id": "S-173-ebf09aacd866"
+  },
+  {
+   "index": 174,
+   "ticket_code": "TIX-S110",
+   "kind": "valid",
+   "scan_id": "S-174-3d83c4e2a0ca"
+  },
+  {
+   "index": 175,
+   "ticket_code": "TIX-S144",
+   "kind": "valid",
+   "scan_id": "S-175-f3e500484051"
+  },
+  {
+   "index": 176,
+   "ticket_code": "TIX-S223",
+   "kind": "valid",
+   "scan_id": "S-176-e1bf40c39629"
+  },
+  {
+   "index": 177,
+   "ticket_code": "TIX-S156",
+   "kind": "valid",
+   "scan_id": "S-177-80f8546418f0"
+  },
+  {
+   "index": 178,
+   "ticket_code": "TIX-S100",
+   "kind": "valid",
+   "scan_id": "S-178-c2943254e8d6"
+  },
+  {
+   "index": 179,
+   "ticket_code": "TIX-S119",
+   "kind": "valid",
+   "scan_id": "S-179-028a6a558a51"
+  },
+  {
+   "index": 180,
+   "ticket_code": "TIX-S056",
+   "kind": "valid",
+   "scan_id": "S-180-b6497307526a"
+  },
+  {
+   "index": 181,
+   "ticket_code": "TIX-S216",
+   "kind": "valid",
+   "scan_id": "S-181-cbcab05a7570"
+  },
+  {
+   "index": 182,
+   "ticket_code": "TIX-S051",
+   "kind": "valid",
+   "scan_id": "S-182-7dcc67db78f9"
+  },
+  {
+   "index": 183,
+   "ticket_code": "TIX-S243",
+   "kind": "valid",
+   "scan_id": "S-183-8a2e583290bf"
+  },
+  {
+   "index": 184,
+   "ticket_code": "TIX-S097",
+   "kind": "valid",
+   "scan_id": "S-184-e4070fcdd6bb"
+  },
+  {
+   "index": 185,
+   "ticket_code": "TIX-S260",
+   "kind": "valid",
+   "scan_id": "S-185-eaca5ed18d2f"
+  },
+  {
+   "index": 186,
+   "ticket_code": "TIX-S128",
+   "kind": "valid",
+   "scan_id": "S-186-22271915b596"
+  },
+  {
+   "index": 187,
+   "ticket_code": "TIX-S252",
+   "kind": "valid",
+   "scan_id": "S-187-48daa606b601"
+  },
+  {
+   "index": 188,
+   "ticket_code": "TIX-S029",
+   "kind": "valid",
+   "scan_id": "S-188-8646297958c7"
+  },
+  {
+   "index": 189,
+   "ticket_code": "TIX-S283",
+   "kind": "cancelled",
+   "scan_id": "S-189-229238bff532"
+  },
+  {
+   "index": 190,
+   "ticket_code": "TIX-S088",
+   "kind": "valid",
+   "scan_id": "S-190-3a425531ca84"
+  },
+  {
+   "index": 191,
+   "ticket_code": "TIX-S269",
+   "kind": "valid",
+   "scan_id": "S-191-311bddd4da20"
+  },
+  {
+   "index": 192,
+   "ticket_code": "TIX-S101",
+   "kind": "valid",
+   "scan_id": "S-192-e40ce25ca477"
+  },
+  {
+   "index": 193,
+   "ticket_code": "TIX-S063",
+   "kind": "valid",
+   "scan_id": "S-193-80c47fca6c8d"
+  },
+  {
+   "index": 194,
+   "ticket_code": "TIX-S107",
+   "kind": "valid",
+   "scan_id": "S-194-0f9e5d1b58f8"
+  },
+  {
+   "index": 195,
+   "ticket_code": "TIX-S195",
+   "kind": "valid",
+   "scan_id": "S-195-fc44bb2ce8f5"
+  },
+  {
+   "index": 196,
+   "ticket_code": "TIX-S254",
+   "kind": "valid",
+   "scan_id": "S-196-090b426785f3"
+  },
+  {
+   "index": 197,
+   "ticket_code": "TIX-S163",
+   "kind": "valid",
+   "scan_id": "S-197-751fd37caf49"
+  },
+  {
+   "index": 198,
+   "ticket_code": "TIX-S197",
+   "kind": "valid",
+   "scan_id": "S-198-e5f477ade2ef"
+  },
+  {
+   "index": 199,
+   "ticket_code": "TIX-S218",
+   "kind": "valid",
+   "scan_id": "S-199-3943c5859598"
+  },
+  {
+   "index": 200,
+   "ticket_code": "TIX-S003",
+   "kind": "valid",
+   "scan_id": "S-200-93fe8b4f528b"
+  },
+  {
+   "index": 201,
+   "ticket_code": "TIX-S037",
+   "kind": "valid",
+   "scan_id": "S-201-d2ad6f3ee366"
+  },
+  {
+   "index": 202,
+   "ticket_code": "TIX-S154",
+   "kind": "valid",
+   "scan_id": "S-202-421bc6064fb2"
+  },
+  {
+   "index": 203,
+   "ticket_code": "TIX-S028",
+   "kind": "valid",
+   "scan_id": "S-203-f5b7cda88df6"
+  },
+  {
+   "index": 204,
+   "ticket_code": "TIX-S209",
+   "kind": "valid",
+   "scan_id": "S-204-b41f8d614b9f"
+  },
+  {
+   "index": 205,
+   "ticket_code": "TIX-S235",
+   "kind": "valid",
+   "scan_id": "S-205-4dc5a9ad3335"
+  },
+  {
+   "index": 206,
+   "ticket_code": "TIX-S038",
+   "kind": "valid",
+   "scan_id": "S-206-64be5f0f37ea"
+  },
+  {
+   "index": 207,
+   "ticket_code": "TIX-S015",
+   "kind": "valid",
+   "scan_id": "S-207-7391cc4ea7e2"
+  },
+  {
+   "index": 208,
+   "ticket_code": "TIX-S188",
+   "kind": "valid",
+   "scan_id": "S-208-4afc0860d6d7"
+  },
+  {
+   "index": 209,
+   "ticket_code": "TIX-S030",
+   "kind": "valid",
+   "scan_id": "S-209-8d1fdb16b048"
+  },
+  {
+   "index": 210,
+   "ticket_code": "TIX-S093",
+   "kind": "valid",
+   "scan_id": "S-210-187f8a9865ae"
+  },
+  {
+   "index": 211,
+   "ticket_code": "TIX-S026",
+   "kind": "valid",
+   "scan_id": "S-211-260d21b7ef5f"
+  },
+  {
+   "index": 212,
+   "ticket_code": "TIX-S121",
+   "kind": "valid",
+   "scan_id": "S-212-3892fc3f9cc3"
+  },
+  {
+   "index": 213,
+   "ticket_code": "TIX-S085",
+   "kind": "valid",
+   "scan_id": "S-213-3d616626109b"
+  },
+  {
+   "index": 214,
+   "ticket_code": "TIX-S123",
+   "kind": "valid",
+   "scan_id": "S-214-a31e717baf57"
+  },
+  {
+   "index": 215,
+   "ticket_code": "TIX-S224",
+   "kind": "valid",
+   "scan_id": "S-215-1a8103f08fd6"
+  },
+  {
+   "index": 216,
+   "ticket_code": "TIX-S053",
+   "kind": "valid",
+   "scan_id": "S-216-528e3412a17c"
+  },
+  {
+   "index": 217,
+   "ticket_code": "TIX-S072",
+   "kind": "valid",
+   "scan_id": "S-217-42ffb01cd744"
+  },
+  {
+   "index": 218,
+   "ticket_code": "TIX-S206",
+   "kind": "valid",
+   "scan_id": "S-218-c1eee9f20f3a"
+  },
+  {
+   "index": 219,
+   "ticket_code": "TIX-S244",
+   "kind": "valid",
+   "scan_id": "S-219-44c2c82123ad"
+  },
+  {
+   "index": 220,
+   "ticket_code": "TIX-S014",
+   "kind": "valid",
+   "scan_id": "S-220-3f96fb26178c"
+  },
+  {
+   "index": 221,
+   "ticket_code": "TIX-S007",
+   "kind": "valid",
+   "scan_id": "S-221-231d6eed2705"
+  },
+  {
+   "index": 222,
+   "ticket_code": "TIX-S147",
+   "kind": "valid",
+   "scan_id": "S-222-e09768e4b739"
+  },
+  {
+   "index": 223,
+   "ticket_code": "TIX-S264",
+   "kind": "valid",
+   "scan_id": "S-223-155fadfd5d5e"
+  },
+  {
+   "index": 224,
+   "ticket_code": "TIX-S008",
+   "kind": "valid",
+   "scan_id": "S-224-607aaddd01d6"
+  },
+  {
+   "index": 225,
+   "ticket_code": "TIX-S128",
+   "kind": "duplicate",
+   "scan_id": "S-225-317ee378da49"
+  },
+  {
+   "index": 226,
+   "ticket_code": "TIX-S005",
+   "kind": "valid",
+   "scan_id": "S-226-dc7955c72d2d"
+  },
+  {
+   "index": 227,
+   "ticket_code": "TIX-S046",
+   "kind": "valid",
+   "scan_id": "S-227-dc317f19de1c"
+  },
+  {
+   "index": 228,
+   "ticket_code": "TIX-S256",
+   "kind": "valid",
+   "scan_id": "S-228-8877b16bbe71"
+  },
+  {
+   "index": 229,
+   "ticket_code": "TIX-S099",
+   "kind": "valid",
+   "scan_id": "S-229-dbcf019bb081"
+  },
+  {
+   "index": 230,
+   "ticket_code": "TIX-S115",
+   "kind": "valid",
+   "scan_id": "S-230-6bc925dedf14"
+  },
+  {
+   "index": 231,
+   "ticket_code": "TIX-S104",
+   "kind": "valid",
+   "scan_id": "S-231-6f1813c6eb1a"
+  },
+  {
+   "index": 232,
+   "ticket_code": "TIX-S122",
+   "kind": "valid",
+   "scan_id": "S-232-4be600a895e5"
+  },
+  {
+   "index": 233,
+   "ticket_code": "TIX-S078",
+   "kind": "valid",
+   "scan_id": "S-233-cd8b64123e2e"
+  },
+  {
+   "index": 234,
+   "ticket_code": "TIX-S027",
+   "kind": "valid",
+   "scan_id": "S-234-522174797ab7"
+  },
+  {
+   "index": 235,
+   "ticket_code": "TIX-S111",
+   "kind": "valid",
+   "scan_id": "S-235-e59975761694"
+  },
+  {
+   "index": 236,
+   "ticket_code": "TIX-S276",
+   "kind": "valid",
+   "scan_id": "S-236-daeb741818d6"
+  },
+  {
+   "index": 237,
+   "ticket_code": "TIX-S178",
+   "kind": "valid",
+   "scan_id": "S-237-5797b0f0c446"
+  },
+  {
+   "index": 238,
+   "ticket_code": "TIX-S192",
+   "kind": "valid",
+   "scan_id": "S-238-f615c2b50feb"
+  },
+  {
+   "index": 239,
+   "ticket_code": "TIX-S024",
+   "kind": "valid",
+   "scan_id": "S-239-3d45e36b90ff"
+  },
+  {
+   "index": 240,
+   "ticket_code": "TIX-S270",
+   "kind": "valid",
+   "scan_id": "S-240-44f2f450604c"
+  },
+  {
+   "index": 241,
+   "ticket_code": "TIX-S212",
+   "kind": "valid",
+   "scan_id": "S-241-a5a92e272792"
+  },
+  {
+   "index": 242,
+   "ticket_code": "TIX-S142",
+   "kind": "valid",
+   "scan_id": "S-242-bf3035bbf4cf"
+  },
+  {
+   "index": 243,
+   "ticket_code": "TIX-S018",
+   "kind": "valid",
+   "scan_id": "S-243-23678574b815"
+  },
+  {
+   "index": 244,
+   "ticket_code": "TIX-S124",
+   "kind": "valid",
+   "scan_id": "S-244-56d31d1717e8"
+  },
+  {
+   "index": 245,
+   "ticket_code": "TIX-S242",
+   "kind": "valid",
+   "scan_id": "S-245-7a916adbb301"
+  },
+  {
+   "index": 246,
+   "ticket_code": "TIX-S019",
+   "kind": "valid",
+   "scan_id": "S-246-ff71f9958ed0"
+  },
+  {
+   "index": 247,
+   "ticket_code": "TIX-S172",
+   "kind": "valid",
+   "scan_id": "S-247-52dac326edf5"
+  },
+  {
+   "index": 248,
+   "ticket_code": "TIX-S136",
+   "kind": "valid",
+   "scan_id": "S-248-a48473fb1225"
+  },
+  {
+   "index": 249,
+   "ticket_code": "TIX-S167",
+   "kind": "valid",
+   "scan_id": "S-249-24a79e6cb346"
+  },
+  {
+   "index": 250,
+   "ticket_code": "TIX-S190",
+   "kind": "valid",
+   "scan_id": "S-250-deb370e351fa"
+  },
+  {
+   "index": 251,
+   "ticket_code": "TIX-S184",
+   "kind": "valid",
+   "scan_id": "S-251-82864f66b5d8"
+  },
+  {
+   "index": 252,
+   "ticket_code": "TIX-S077",
+   "kind": "valid",
+   "scan_id": "S-252-62517757573c"
+  },
+  {
+   "index": 253,
+   "ticket_code": "TIX-S220",
+   "kind": "valid",
+   "scan_id": "S-253-8d3c9eb72dae"
+  },
+  {
+   "index": 254,
+   "ticket_code": "TIX-S052",
+   "kind": "valid",
+   "scan_id": "S-254-cb9496e7a5ee"
+  },
+  {
+   "index": 255,
+   "ticket_code": "TIX-S141",
+   "kind": "valid",
+   "scan_id": "S-255-a335c9de3fd4"
+  },
+  {
+   "index": 256,
+   "ticket_code": "TIX-S194",
+   "kind": "valid",
+   "scan_id": "S-256-ed023934ea3e"
+  },
+  {
+   "index": 257,
+   "ticket_code": "TIX-S247",
+   "kind": "valid",
+   "scan_id": "S-257-00d65397a317"
+  },
+  {
+   "index": 258,
+   "ticket_code": "TIX-S229",
+   "kind": "valid",
+   "scan_id": "S-258-7596f8280fd8"
+  },
+  {
+   "index": 259,
+   "ticket_code": "TIX-S258",
+   "kind": "valid",
+   "scan_id": "S-259-194c1de4f576"
+  },
+  {
+   "index": 260,
+   "ticket_code": "TIX-S133",
+   "kind": "valid",
+   "scan_id": "S-260-373ae2e4ffe8"
+  },
+  {
+   "index": 261,
+   "ticket_code": "TIX-S238",
+   "kind": "valid",
+   "scan_id": "S-261-5b8fd7e0d9f3"
+  },
+  {
+   "index": 262,
+   "ticket_code": "TIX-S070",
+   "kind": "valid",
+   "scan_id": "S-262-7b4356213834"
+  },
+  {
+   "index": 263,
+   "ticket_code": "TIX-S152",
+   "kind": "valid",
+   "scan_id": "S-263-e6b4fe1751c4"
+  },
+  {
+   "index": 264,
+   "ticket_code": "TIX-S253",
+   "kind": "duplicate",
+   "scan_id": "S-264-ae364d3a886c"
+  },
+  {
+   "index": 265,
+   "ticket_code": "TIX-S049",
+   "kind": "valid",
+   "scan_id": "S-265-8f5837e06c88"
+  },
+  {
+   "index": 266,
+   "ticket_code": "TIX-S250",
+   "kind": "valid",
+   "scan_id": "S-266-f43e89aa7ae8"
+  },
+  {
+   "index": 267,
+   "ticket_code": "TIX-S060",
+   "kind": "valid",
+   "scan_id": "S-267-ccda393021dd"
+  },
+  {
+   "index": 268,
+   "ticket_code": "TIX-S165",
+   "kind": "valid",
+   "scan_id": "S-268-8a21059cf1a3"
+  },
+  {
+   "index": 269,
+   "ticket_code": "TIX-S023",
+   "kind": "duplicate",
+   "scan_id": "S-269-c82097019f31"
+  },
+  {
+   "index": 270,
+   "ticket_code": "TIX-S189",
+   "kind": "valid",
+   "scan_id": "S-270-ba134875513d"
+  },
+  {
+   "index": 271,
+   "ticket_code": "TIX-S279",
+   "kind": "valid",
+   "scan_id": "S-271-8869a92e5fe4"
+  },
+  {
+   "index": 272,
+   "ticket_code": "TIX-S248",
+   "kind": "valid",
+   "scan_id": "S-272-72358a64b6e7"
+  },
+  {
+   "index": 273,
+   "ticket_code": "TIX-S001",
+   "kind": "valid",
+   "scan_id": "S-273-d8f5b2e26f45"
+  },
+  {
+   "index": 274,
+   "ticket_code": "TIX-S182",
+   "kind": "valid",
+   "scan_id": "S-274-c42f9179427c"
+  },
+  {
+   "index": 275,
+   "ticket_code": "TIX-S281",
+   "kind": "cancelled",
+   "scan_id": "S-275-b0ade8898683"
+  },
+  {
+   "index": 276,
+   "ticket_code": "TIX-S071",
+   "kind": "valid",
+   "scan_id": "S-276-68af3e87fe9e"
+  },
+  {
+   "index": 277,
+   "ticket_code": "TIX-S139",
+   "kind": "valid",
+   "scan_id": "S-277-96484be4fb33"
+  },
+  {
+   "index": 278,
+   "ticket_code": "TIX-S040",
+   "kind": "valid",
+   "scan_id": "S-278-021759206f24"
+  },
+  {
+   "index": 279,
+   "ticket_code": "TIX-S086",
+   "kind": "valid",
+   "scan_id": "S-279-54c9c192736b"
+  },
+  {
+   "index": 280,
+   "ticket_code": "TIX-S267",
+   "kind": "valid",
+   "scan_id": "S-280-84ea49962cc1"
+  },
+  {
+   "index": 281,
+   "ticket_code": "TIX-S106",
+   "kind": "valid",
+   "scan_id": "S-281-3c3b930e20a3"
+  },
+  {
+   "index": 282,
+   "ticket_code": "TIX-S205",
+   "kind": "valid",
+   "scan_id": "S-282-f66fcbffef4f"
+  },
+  {
+   "index": 283,
+   "ticket_code": "TIX-S160",
+   "kind": "valid",
+   "scan_id": "S-283-72d5764260ff"
+  },
+  {
+   "index": 284,
+   "ticket_code": "TIX-S261",
+   "kind": "valid",
+   "scan_id": "S-284-7642874d2ea3"
+  },
+  {
+   "index": 285,
+   "ticket_code": "TIX-S208",
+   "kind": "valid",
+   "scan_id": "S-285-4db1c10740c3"
+  },
+  {
+   "index": 286,
+   "ticket_code": "TIX-S079",
+   "kind": "valid",
+   "scan_id": "S-286-d70db83e4cae"
+  },
+  {
+   "index": 287,
+   "ticket_code": "TIX-S166",
+   "kind": "valid",
+   "scan_id": "S-287-05e0128e3078"
+  },
+  {
+   "index": 288,
+   "ticket_code": "TIX-S257",
+   "kind": "valid",
+   "scan_id": "S-288-b2b813ab3548"
+  },
+  {
+   "index": 289,
+   "ticket_code": "TIX-S240",
+   "kind": "valid",
+   "scan_id": "S-289-7d40e9a610ec"
+  },
+  {
+   "index": 290,
+   "ticket_code": "TIX-S031",
+   "kind": "valid",
+   "scan_id": "S-290-bdb0e8bb40b8"
+  },
+  {
+   "index": 291,
+   "ticket_code": "TIX-S159",
+   "kind": "valid",
+   "scan_id": "S-291-09f8be910b8c"
+  },
+  {
+   "index": 292,
+   "ticket_code": "TIX-S234",
+   "kind": "valid",
+   "scan_id": "S-292-7d50771e7fb3"
+  },
+  {
+   "index": 293,
+   "ticket_code": "TIX-S012",
+   "kind": "valid",
+   "scan_id": "S-293-e015cb752bd5"
+  },
+  {
+   "index": 294,
+   "ticket_code": "TIX-S127",
+   "kind": "valid",
+   "scan_id": "S-294-27e8a0a7aecc"
+  },
+  {
+   "index": 295,
+   "ticket_code": "TIX-S200",
+   "kind": "valid",
+   "scan_id": "S-295-81f4728eeacf"
+  },
+  {
+   "index": 296,
+   "ticket_code": "TIX-S180",
+   "kind": "valid",
+   "scan_id": "S-296-c86a5ccad68d"
+  },
+  {
+   "index": 297,
+   "ticket_code": "TIX-S280",
+   "kind": "cancelled",
+   "scan_id": "S-297-2c045988e53b"
+  },
+  {
+   "index": 298,
+   "ticket_code": "TIX-S164",
+   "kind": "valid",
+   "scan_id": "S-298-75e4b944ee0a"
+  },
+  {
+   "index": 299,
+   "ticket_code": "TIX-S140",
+   "kind": "valid",
+   "scan_id": "S-299-3be34146be32"
+  }
+ ]
+}

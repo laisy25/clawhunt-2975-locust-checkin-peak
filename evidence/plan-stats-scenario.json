@@ -1,0 +1,9 @@
+{
+ "event_id": "5b908a23-b71a-53fe-b04b-ef46e9c59ae5",
+ "window_seconds": 900,
+ "kind_counts": {
+  "valid": 279,
+  "cancelled": 6,
+  "duplicate": 15
+ }
+}

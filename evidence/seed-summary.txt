@@ -1,0 +1,3 @@
+event scenario: id=5b908a23-b71a-53fe-b04b-ef46e9c59ae5 tickets=285 scans=300 kinds={'valid': 279, 'cancelled': 6, 'duplicate': 15} window=900s -> locust\plan-scenario.json
+event burst: id=14980fd7-d523-54f0-ac80-7799db45e081 tickets=285 scans=300 kinds={'valid': 279, 'cancelled': 6, 'duplicate': 15} window=60s -> locust\plan-burst.json
+post-seed rows: checkin_record=0 scan_attempt=0

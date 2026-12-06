@@ -1,0 +1,99 @@
+{
+ "generated_at": "2026-12-06T10:34:30+08:00",
+ "schema_ok": true,
+ "all_ok": false,
+ "events": {
+  "scenario": {
+   "event_id": "5b908a23-b71a-53fe-b04b-ef46e9c59ae5",
+   "title": "会员开放日 · 开场前签到高峰（300 人）",
+   "checks": [
+    {
+     "check": "A. 同一张票只有一条签到记录（无重复行）",
+     "ok": true,
+     "detail": "重复分组 = 0"
+    },
+    {
+     "check": "B. 首次扫码 = 签到记录数",
+     "ok": false,
+     "detail": "checkin_record = 0 / 计划首次扫码 = 279"
+    },
+    {
+     "check": "C. 重复扫码全部被识别为 duplicate 且未新增签到",
+     "ok": false,
+     "detail": "duplicate 审计行 = 0 / 计划重复扫码 = 15"
+    },
+    {
+     "check": "D. 已取消票全部被拒绝（409/TICKET_CANCELLED），无签到、无互动",
+     "ok": false,
+     "detail": "拒绝审计行 = 0 / 计划已取消扫码 = 6；已取消票的签到行 = 0"
+    },
+    {
+     "check": "E. 互动记录一一对应：每个签到恰好一条，无孤儿",
+     "ok": true,
+     "detail": "互动 = 0 / 签到 = 0；孤儿 = 0；缺互动 = 0"
+    },
+    {
+     "check": "F. 300 次扫码与计划逐条对齐（accepted 279 / duplicate 15 / rejected 6）",
+     "ok": false,
+     "detail": "审计行 = 0 / 计划 = 300；缺失 = 300；结果不符 = 0"
+    },
+    {
+     "check": "G. 票状态与签到时间同步（279 used，checked_in_at 非空）",
+     "ok": false,
+     "detail": "used 票 = 0；缺时间的 used 票 = 0"
+    },
+    {
+     "check": "H. 每次扫码都记了服务端耗时（可用于 P95 复核）",
+     "ok": false,
+     "detail": "有 latency_ms 的审计行 = 0 / 300"
+    }
+   ]
+  },
+  "burst": {
+   "event_id": "14980fd7-d523-54f0-ac80-7799db45e081",
+   "title": "行业沙龙 · 开场瞬时涌入（300 人）",
+   "checks": [
+    {
+     "check": "A. 同一张票只有一条签到记录（无重复行）",
+     "ok": true,
+     "detail": "重复分组 = 0"
+    },
+    {
+     "check": "B. 首次扫码 = 签到记录数",
+     "ok": true,
+     "detail": "checkin_record = 279 / 计划首次扫码 = 279"
+    },
+    {
+     "check": "C. 重复扫码全部被识别为 duplicate 且未新增签到",
+     "ok": true,
+     "detail": "duplicate 审计行 = 15 / 计划重复扫码 = 15"
+    },
+    {
+     "check": "D. 已取消票全部被拒绝（409/TICKET_CANCELLED），无签到、无互动",
+     "ok": true,
+     "detail": "拒绝审计行 = 6 / 计划已取消扫码 = 6；已取消票的签到行 = 0"
+    },
+    {
+     "check": "E. 互动记录一一对应：每个签到恰好一条，无孤儿",
+     "ok": true,
+     "detail": "互动 = 279 / 签到 = 279；孤儿 = 0；缺互动 = 0"
+    },
+    {
+     "check": "F. 300 次扫码与计划逐条对齐（accepted 279 / duplicate 15 / rejected 6）",
+     "ok": true,
+     "detail": "审计行 = 300 / 计划 = 300；缺失 = 0；结果不符 = 0"
+    },
+    {
+     "check": "G. 票状态与签到时间同步（279 used，checked_in_at 非空）",
+     "ok": true,
+     "detail": "used 票 = 279；缺时间的 used 票 = 0"
+    },
+    {
+     "check": "H. 每次扫码都记了服务端耗时（可用于 P95 复核）",
+     "ok": true,
+     "detail": "有 latency_ms 的审计行 = 300 / 300"
+    }
+   ]
+  }
+ }
+}
